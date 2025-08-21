@@ -1,0 +1,10 @@
+Pair 1 having link speed in Mbps: 5823.414634
+Pair 2 having link speed in Mbps: 19896.666667
+Pair 3 having link speed in Mbps: 7235.151515
+Pair 4 having link speed in Mbps: 9183.076923
+Pair 5 having link speed in Mbps: 8527.142857
+Pair 6 having link speed in Mbps: 2170.545455
+Pair 7 having link speed in Mbps: 7022.352941
+Pair 8 having link speed in Mbps: 17054.285714
+Pair 9 having link speed in Mbps: 6821.714286
+Pair 10 having link speed in Mbps: 8842.962963

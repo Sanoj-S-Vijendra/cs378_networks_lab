@@ -1,0 +1,11 @@
+Pair 1 having link speed in Mbps: 332.713514
+Pair 2 having link speed in Mbps: 320.166450
+Pair 3 having link speed in Mbps: 326.535809
+Pair 4 having link speed in Mbps: 294.859880
+Pair 5 having link speed in Mbps: 305.848447
+Pair 6 having link speed in Mbps: 302.466830
+Pair 7 having link speed in Mbps: 304.712871
+Pair 8 having link speed in Mbps: 326.535809
+Pair 9 having link speed in Mbps: 254.084623
+Pair 10 having link speed in Mbps: 322.261780
+r'Pair \d+ having link speed in Mbps: ([\d.]+

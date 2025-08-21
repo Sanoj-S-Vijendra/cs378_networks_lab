@@ -1,0 +1,29 @@
+PART 1: Investigating HTTP Traffic with Wireshark
+a)  Client's version of HTTP is 1.1.
+    Server's version of HTTP is also 1.1.
+b)  Client is 192.168.1.102 and 
+    Server is 128.119.245.12.
+c)  200 OK.
+d)  HTML file which client is retrieving was last modified on Tue, 23 Sep 2003, 05:29:50 GMT.
+e)  439 bytes.
+
+PART 2: Basic Authentication over HTTP
+a) Status Code is 401 and Status Phrase is "Authorization Required".
+   Status Code 401: This status code indicates that the request has not been applied because it lacks valid authentication credentials for the target resource. 
+   Status Phrase "Authorization Required": The server likely has access control measures in place to protect certain resources. When the client (192.168.1.102) tried to access the resource, the server found that the client had not provided any authentication information, so it responded with a 401 status to indicate that authentication is required.
+b) Yes, second GET request succeeded because clien't has added authorization.
+    Authorization: Basic ZXRoLXN0dWRlbnRzOm5ldHdvcmtz\r\n
+        Credentials: eth-students:networks
+c) Username: eth-students
+   Password: networks
+
+PART 3: Analyzing and Decrypting TLS Traffic
+Public Key Cryptography
+It provide a way for two parties to securely communicate over the Internet. Each party generates a pair of keys: a public key, which can be shared openly, and a private key, which is kept secret. When one party wants to send a secure message, they encrypt it using the recipient's public key. This ensures that only the recipient can decrypt the message using their private key, preventing eavesdroppers from understanding the content.
+a) Cipher common between both SSL endpoints : ECDHE-RSA-AES256-GCM-SHA384
+b) Protocol: TLSv1.2
+c) Master Key: 9F9A0F19A02BDDBE1A05926597D622CCA06D2AF416A28AD9C03163B87FF1B0C67824BBDB595B32D8027DB566EC04FB25
+
+PART 4: Capturing Your Oown Traffic
+a) Page was last modified on Wed, 19 Jun 2022, 00:23:22 GMT.
+b) 

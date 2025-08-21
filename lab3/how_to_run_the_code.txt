@@ -1,0 +1,11 @@
+Sender:
+1. Write your desired node number in " your_node = Node() ". eg; "your_node = Node(2)" for node 2.
+2. Run the code using "python3 sender.py".
+3. Follow the steps that come in terminal.
+4. Enter "exit" when you like to end the message enqueing.
+5. Hit enter.
+6. Hit enter for subsequent message sending (when desired).
+
+Receiver:
+1. Write your desired node number in " receiver_node_id = 2 ". eg; "receiver_node_id = 1" for node 1.
+2. Run the code using "python3 receiver.py".
